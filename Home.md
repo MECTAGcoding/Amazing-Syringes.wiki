@@ -7,6 +7,8 @@ Welcome to the Amazing-Syringes wiki!
 - AMAZING! is named AMAZING/! in GUI
 - Game crashes (sometimes) when using AMAZING! Syringe
 
+Did you find any bugs? Report them >>> http://mectagcoding.weebly.com/support.html
+
 
 
 **1.1 Changelog:**
