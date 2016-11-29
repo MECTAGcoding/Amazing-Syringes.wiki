@@ -4,6 +4,12 @@
 
 
 
+**Report bugs:**
+
+- http://mectagcoding.weebly.com/support.html
+
+
+
 **Twitter:**
 
 - @mectagcoding
